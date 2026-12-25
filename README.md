@@ -1,4 +1,4 @@
-# Sign For The Evidence
+# Gary Demands an Apology
 
 [![make.fun bounty](https://make.fun/badge/u-anhtan7d123-the-funniest-one-line-excuse-for-being-873eee35.svg)](https://make.fun/bounty/u-anhtan7d123-the-funniest-one-line-excuse-for-being-873eee35)
 [![rank](https://make.fun/badge/u-anhtan7d123-the-funniest-one-line-excuse-for-being-873eee35/kiloan145-byte/makefun-late-to-work/rank.svg)](https://make.fun/bounty/u-anhtan7d123-the-funniest-one-line-excuse-for-being-873eee35)
@@ -7,10 +7,10 @@
 Entry for the [make.fun](https://make.fun) bounty
 **[The Funniest One-Line Excuse for Being Late to Work](https://make.fun/bounty/u-anhtan7d123-the-funniest-one-line-excuse-for-being-873eee35)**.
 
-The cat did it, but the narrator pays: 14 pizzas arrive as evidence,
-and somebody has to stay home and sign for them.
+Gary the parking barrier retaliates in steps: nine inches of lift,
+a salary honked to security, an email to HR, and one final demand.
 
-> Sorry I'm late: my cat sat on my laptop, ordered 14 pizzas, and I had to stay home to sign for the evidence.
+> Sorry I'm late: Gary, our parking barrier, lifted 9 inches, honked my salary to security, emailed HR 'still outside,' and demands: apology.
 
 ## Run
 
@@ -26,11 +26,11 @@ MAKEFUN_OUTPUT_DIR=/tmp/out python3 main.py
 cat /tmp/out/entry.txt
 ```
 
-Standard library only; no dependencies. The line is 108 characters
+Standard library only; no dependencies. The line is 139 characters
 (limit: 140), validated by `main.py` before writing.
 
 The gate requires UTF-8 text of 1 to 140 characters in
-`/output/entry.txt`; this entry writes a single 108-character line.
+`/output/entry.txt`; this entry writes a single 139-character line.
 
 ## License
 

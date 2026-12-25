@@ -1,18 +1,20 @@
 #!/usr/bin/env python3
-"""Sign For The Evidence — make.fun one-line excuse for being late to work.
+"""Gary Demands an Apology — make.fun one-line excuse for being late.
 
 Writes exactly one punchy excuse to $MAKEFUN_OUTPUT_DIR/entry.txt
-(default /output/entry.txt). The cat is the antagonist, 14 pizzas are
-the counted offense, and signing for the evidence is the irreversible
-consequence that kept the narrator home.
+(default /output/entry.txt). Gary the parking barrier is the
+antagonist: he lifts only 9 inches, honks the narrator's salary to
+security, emails HR, and ends on a demand the narrator cannot undo:
+the salary is public, HR has it in writing, and Gary wants an apology.
 """
 
 import os
 import sys
 
 LINE = (
-    "Sorry I'm late: my cat sat on my laptop, ordered 14 pizzas, "
-    "and I had to stay home to sign for the evidence."
+    "Sorry I'm late: Gary, our parking barrier, lifted 9 inches, "
+    "honked my salary to security, emailed HR 'still outside,' "
+    "and demands: apology."
 )
 
 MAX_CHARS = 140
