@@ -1,20 +1,24 @@
 #!/usr/bin/env python3
-"""Gary Demands an Apology — make.fun one-line excuse for being late.
+"""Like Before the Promotion — make.fun one-line excuse for being late.
 
-Writes exactly one punchy excuse to $MAKEFUN_OUTPUT_DIR/entry.txt
-(default /output/entry.txt). Gary the parking barrier is the
-antagonist: he lifts only 9 inches, honks the narrator's salary to
-security, emails HR, and ends on a demand the narrator cannot undo:
-the salary is public, HR has it in writing, and Gary wants an apology.
+Writes exactly one excuse to $MAKEFUN_OUTPUT_DIR/entry.txt
+(default /output/entry.txt). Mia, 6, is the second character: she
+hid the narrator's keys in her lunchbox so he would walk her to
+school again, the way he did before his promotion took the
+mornings. The change is permanent — Fridays are hers now — the
+narrator loses his punctuality, and her dialogue lands as the
+final words. The punishment is emotional, not administrative:
+a daughter reclaiming her father, one school walk at a time.
+129 of 140 characters, one line, no dependencies.
 """
 
 import os
 import sys
 
 LINE = (
-    "Sorry I'm late: Gary, our parking barrier, lifted 9 inches, "
-    "honked my salary to security, emailed HR 'still outside,' "
-    "and demands: apology."
+    "Sorry I'm late: Mia, 6, hid my keys in her lunchbox so I'd "
+    "walk her to school; Fridays are hers now: "
+    "'Like before the promotion.'"
 )
 
 MAX_CHARS = 140
